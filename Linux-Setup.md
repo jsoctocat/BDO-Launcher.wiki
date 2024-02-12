@@ -1,6 +1,6 @@
 ## Linux Setup
 1. By default the following launch options are used to start the game on Linux, if you are planning to use a different version of Proton, you would have to change the launch option as the path to the proton file would be different
-2. STEAM_COMPAT_CLIENT_INSTALL_PATH=~/.local/share/Steam/ STEAM_COMPAT_DATA_PATH=~/.local/share/Steam/steamapps/compatdata/ nohup ~/.local/share/Steam/steamapps/common/'Proton - Experimental'/proton run
+2. STEAM_COMPAT_CLIENT_INSTALL_PATH=\~/.local/share/Steam/ STEAM_COMPAT_DATA_PATH=\~/.local/share/Steam/steamapps/compatdata/ nohup ~/.local/share/Steam/steamapps/common/'Proton - Experimental'/proton run
 2. If you need any additional launch options put them before nohup such as ../tdata/ DXVK_HUD=1 DRI_PRIME=1 MESA_VK_DEVICE_SELECT=1 nohup
 3. CPU core affinity tweak is not supported on Linux
 - NOTE: "nohup" must be included or the game will close with the launcher at start up, the above paths are default steam install locations, and is using Proton - Experimental
