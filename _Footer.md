@@ -1,0 +1,1 @@
+If you want to start Launcher.desktop directly from the launcher folder, copy the content in "Comment[en_US]=" field and replace the content in "Exec=" field
