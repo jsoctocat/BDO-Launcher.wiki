@@ -39,5 +39,3 @@
 <p align="center">
   <img src="https://github.com/jsoctocat/BDO-Launcher/assets/42134925/583b5efc-53af-4982-aa50-7fe1c312fff9">
 </p>
-
-### If you want to start Launcher.desktop directly from the launcher folder, copy the content in "Comment[en_US]=" field and replace the content in "Exec=" field
